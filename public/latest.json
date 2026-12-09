@@ -1,24 +1,24 @@
 {
-  "epoch": 1796754426,
+  "epoch": 1796791620,
   "data": [
     {
       "currency": "USD",
-      "buy": "5350.00",
-      "sell": "5234.00"
+      "buy": "5312.00",
+      "sell": "5256.00"
     },
     {
       "currency": "THB",
-      "buy": "157.99",
-      "sell": "154.56"
+      "buy": "156.92",
+      "sell": "155.27"
     }
   ],
-  "updatedAt": "2026-12-08T18:27:06.071Z",
+  "updatedAt": "2026-12-09T04:47:00.891Z",
   "source": "bybit",
   "sampleCounts": {
     "usdBuy": 10,
     "usdSell": 10
   },
-  "usdtThbPerUsd": 33.863876,
+  "usdtThbPerUsd": 33.851706,
   "probes": {
     "binance": {
       "BUY": {
@@ -39,13 +39,13 @@
         "success": true,
         "total": 20,
         "usable": 10,
-        "median": 5350
+        "median": 5312
       },
       "SELL": {
         "success": true,
         "total": 20,
         "usable": 10,
-        "median": 5234
+        "median": 5256
       }
     }
   }
