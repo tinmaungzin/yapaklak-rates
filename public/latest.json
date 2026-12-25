@@ -1,24 +1,24 @@
 {
-  "epoch": 1798152922,
+  "epoch": 1798178396,
   "data": [
     {
       "currency": "USD",
-      "buy": "5630.00",
-      "sell": "5563.00"
+      "buy": "5720.00",
+      "sell": "5581.41"
     },
     {
       "currency": "THB",
-      "buy": "165.27",
-      "sell": "163.31"
+      "buy": "168.74",
+      "sell": "164.65"
     }
   ],
-  "updatedAt": "2026-12-24T22:55:22.218Z",
-  "source": "bybit",
+  "updatedAt": "2026-12-25T05:59:56.564Z",
+  "source": "okx",
   "sampleCounts": {
-    "usdBuy": 10,
+    "usdBuy": 3,
     "usdSell": 10
   },
-  "usdtThbPerUsd": 34.065076,
+  "usdtThbPerUsd": 33.898845,
   "probes": {
     "binance": {
       "BUY": {
@@ -36,16 +36,32 @@
     },
     "bybit": {
       "BUY": {
+        "success": false,
+        "total": 0,
+        "usable": 0,
+        "median": null,
+        "error": "Bybit BUY returned invalid JSON: Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+      },
+      "SELL": {
+        "success": false,
+        "total": 0,
+        "usable": 0,
+        "median": null,
+        "error": "Bybit SELL returned invalid JSON: Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+      }
+    },
+    "okx": {
+      "BUY": {
         "success": true,
-        "total": 20,
-        "usable": 10,
-        "median": 5630
+        "total": 3,
+        "usable": 3,
+        "median": 5720
       },
       "SELL": {
         "success": true,
-        "total": 20,
+        "total": 82,
         "usable": 10,
-        "median": 5563
+        "median": 5581.405000000001
       }
     }
   }
