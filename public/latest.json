@@ -1,18 +1,18 @@
 {
-  "epoch": 1798598495,
+  "epoch": 1798631599,
   "data": [
     {
       "currency": "USD",
-      "buy": "5617.50",
-      "sell": "5585.00"
+      "buy": "5586.00",
+      "sell": "5557.00"
     },
     {
       "currency": "THB",
-      "buy": "165.29",
-      "sell": "164.34"
+      "buy": "164.36",
+      "sell": "163.51"
     }
   ],
-  "updatedAt": "2026-12-30T02:41:35.062Z",
+  "updatedAt": "2026-12-30T11:53:19.923Z",
   "source": "bybit",
   "sampleCounts": {
     "usdBuy": 10,
@@ -39,13 +39,13 @@
         "success": true,
         "total": 20,
         "usable": 10,
-        "median": 5617.5
+        "median": 5586
       },
       "SELL": {
         "success": true,
         "total": 20,
         "usable": 10,
-        "median": 5585
+        "median": 5557
       }
     }
   }
